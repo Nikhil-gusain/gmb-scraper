@@ -1,0 +1,7 @@
+*.json
+.venv
+.venv/
+.venv/*
+*/.venv
+*/.venv/
+*/.venv/*
